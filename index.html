@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VETO Pro Pac 日本總代理站深度拆解</title>
+<style>
+  :root{
+    --bg:#F2ECDF; --surface:#FCFAF4; --surface-2:#F7F1E6; --ink:#22271F; --muted:#62665A; --line:#E4DCCB;
+    --primary:#34573B; --primary-strong:#274430; --primary-soft:rgba(52,87,59,.10); --primary-line:rgba(52,87,59,.30);
+    --clay:#8F6234; --clay-soft:rgba(143,98,52,.12); --clay-line:rgba(143,98,52,.35);
+    --warn:#96611B; --warn-soft:rgba(150,97,27,.10); --warn-line:rgba(150,97,27,.35);
+    --danger:#AF4636; --danger-soft:rgba(175,70,54,.10); --danger-line:rgba(175,70,54,.35);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#15170F; --surface:#1E2016; --surface-2:#24271B; --ink:#ECE9DE; --muted:#9D9B88; --line:#2F3123;
+      --primary:#9BC084; --primary-strong:#B4D49E; --primary-soft:rgba(155,192,132,.14); --primary-line:rgba(155,192,132,.38);
+      --clay:#CB9C6E; --clay-soft:rgba(203,156,110,.16); --clay-line:rgba(203,156,110,.42);
+      --warn:#E0AC5B; --warn-soft:rgba(224,172,91,.14); --warn-line:rgba(224,172,91,.40);
+      --danger:#E0806F; --danger-soft:rgba(224,128,111,.14); --danger-line:rgba(224,128,111,.40);
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#15170F; --surface:#1E2016; --surface-2:#24271B; --ink:#ECE9DE; --muted:#9D9B88; --line:#2F3123;
+    --primary:#9BC084; --primary-strong:#B4D49E; --primary-soft:rgba(155,192,132,.14); --primary-line:rgba(155,192,132,.38);
+    --clay:#CB9C6E; --clay-soft:rgba(203,156,110,.16); --clay-line:rgba(203,156,110,.42);
+    --warn:#E0AC5B; --warn-soft:rgba(224,172,91,.14); --warn-line:rgba(224,172,91,.40);
+    --danger:#E0806F; --danger-soft:rgba(224,128,111,.14); --danger-line:rgba(224,128,111,.40);
+  }
+  :root[data-theme="light"]{
+    --bg:#F2ECDF; --surface:#FCFAF4; --surface-2:#F7F1E6; --ink:#22271F; --muted:#62665A; --line:#E4DCCB;
+    --primary:#34573B; --primary-strong:#274430; --primary-soft:rgba(52,87,59,.10); --primary-line:rgba(52,87,59,.30);
+    --clay:#8F6234; --clay-soft:rgba(143,98,52,.12); --clay-line:rgba(143,98,52,.35);
+    --warn:#96611B; --warn-soft:rgba(150,97,27,.10); --warn-line:rgba(150,97,27,.35);
+    --danger:#AF4636; --danger-soft:rgba(175,70,54,.10); --danger-line:rgba(175,70,54,.35);
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);line-height:1.75;
+    font-family:"Segoe UI","Microsoft JhengHei","PingFang TC","Noto Sans TC",system-ui,sans-serif;}
+  .wrap{max-width:860px;margin:0 auto;padding:44px 22px 60px}
+  header{position:relative}
+  header h1{font-size:1.55rem;font-weight:600;margin:0 44px 8px 0;letter-spacing:.01em;text-wrap:balance}
+  header .sub{color:var(--muted);font-size:.9rem;margin:0}
+  #themeToggle{position:absolute;top:0;right:0;font-size:.76rem;color:var(--muted);background:var(--surface);
+    border:1px solid var(--line);border-radius:999px;padding:6px 14px;cursor:pointer;font-family:inherit;}
+  #themeToggle:hover{border-color:var(--primary-line);color:var(--primary)}
+  h2{font-size:1.15rem;font-weight:600;margin:40px 0 12px;padding-top:6px;border-top:1px solid var(--line)}
+  section:first-of-type h2{border-top:none;padding-top:0}
+  h3{font-size:1rem;font-weight:600;margin:0 0 6px}
+  p{margin:8px 0}
+  .lede{font-size:.86rem;color:var(--muted);margin:-6px 0 16px}
+
+  .callout{background:var(--primary-soft);border:1px solid var(--primary-line);border-left:3px solid var(--primary);
+    border-radius:10px;padding:18px 20px;font-size:.95rem;}
+  .callout p{margin:8px 0}
+  .callout b{font-variant-numeric:tabular-nums}
+  .callout.danger{background:var(--danger-soft);border-color:var(--danger-line);border-left-color:var(--danger)}
+  .callout.clay{background:var(--clay-soft);border-color:var(--clay-line);border-left-color:var(--clay)}
+
+  .pill{display:inline-block;font-size:.74rem;padding:3px 10px;border-radius:999px;letter-spacing:.03em;
+    border:1px solid var(--line);white-space:nowrap;}
+  .pill.verify-double{background:var(--primary-soft);color:var(--primary);border-color:var(--primary-line)}
+  .pill.verify-single{background:var(--warn-soft);color:var(--warn);border-color:var(--warn-line)}
+  .pill.verify-risk{background:var(--danger-soft);color:var(--danger);border-color:var(--danger-line)}
+  .pill.internal{background:var(--surface-2);color:var(--muted);border-color:var(--line)}
+  .pill.infer{background:var(--clay-soft);color:var(--clay);border-color:var(--clay-line)}
+
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:20px;margin:14px 0}
+  .card .badges{margin:0 0 10px;display:flex;flex-wrap:wrap;gap:8px}
+  .card .desc{font-size:.92rem;margin:0;color:var(--muted)}
+  .card + .card{margin-top:14px}
+
+  .tblwrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--surface);margin:14px 0}
+  table{border-collapse:collapse;width:100%;font-size:.87rem;min-width:680px}
+  th{text-align:left;font-size:.76rem;letter-spacing:.05em;color:var(--muted);font-weight:600;
+    padding:10px 14px;border-bottom:1px solid var(--line);background:var(--surface-2);white-space:nowrap}
+  td{padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tr:last-child td{border-bottom:none}
+  td a{color:var(--primary);font-weight:600;text-decoration:none;word-break:break-all}
+  td a:hover{text-decoration:underline}
+  td.muted-cell{color:var(--muted)}
+  td .note{display:block;font-size:.78rem;color:var(--muted);margin-top:2px}
+  td.rowhead{font-weight:600;white-space:nowrap}
+  td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+
+  .taglist{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+
+  ol.insights{margin:10px 0;padding-left:1.3em}
+  ol.insights li{margin:10px 0}
+  ol.insights b{color:var(--ink)}
+
+  .fine{font-size:.86rem;color:var(--muted)}
+  .fine ul{margin:6px 0;padding-left:1.3em}
+  .fine li{margin:5px 0}
+  .fine strong{color:var(--ink)}
+  .fine a{color:var(--muted);word-break:break-all}
+
+  footer{margin-top:44px;font-size:.78rem;color:var(--muted);border-top:1px solid var(--line);padding-top:14px}
+  footer p{margin:4px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <button id="themeToggle" type="button" aria-label="切換深色／淺色主題">切換主題</button>
+  <h1>VETO Pro Pac 日本總代理站深度拆解——LABAVO × Shopify 實例</h1>
+  <p class="sub">如菓市場調查・2026-07-14・對象 vetopropac-japan.com（日本総輸入代理店 LABAVO 直營店）</p>
+</header>
+
+<section>
+<h2>一、結論摘要</h2>
+<div class="callout">
+  <p>平台＝<b>Shopify</b>（130+ 處指紋、標準網域託管）；主題＝付費佈景 <b>Impulse V2 v7.5.1</b>；方案<span class="pill infer">推斷</span>非 Plus（標準／Grow 級，依據見二之(C)）。</p>
+  <p><b>純 B2C 零售站</b>——B2B／批發零痕跡、走線下；<b>273</b> 商品／<b>327</b> 變體／<b>51</b> 集合。</p>
+  <p>支付僅信用卡＋PayPay＋超商代碼；日美溢價僅 <b>0～9%</b> 且全境免運；營運主體 3 人合同會社。</p>
+</div>
+</section>
+
+<section>
+<h2>二、技術面拆解</h2>
+
+<h3>(A) App 堆疊</h3>
+<div class="tblwrap">
+<table>
+<thead><tr><th>App</th><th>用途</th></tr></thead>
+<tbody>
+<tr><td class="rowhead">Judge.me</td><td>商品評價</td></tr>
+<tr><td class="rowhead">Klaviyo</td><td>Email／SMS 行銷</td></tr>
+<tr><td class="rowhead">Candy Rack</td><td>購物車加購 upsell</td></tr>
+<tr><td class="rowhead">GemPages</td><td>落地頁編輯器</td></tr>
+<tr><td class="rowhead">Globo Form Builder</td><td>聯絡表單</td></tr>
+<tr><td class="rowhead">Asklayer</td><td>問卷（檔名帶 dev 疑測試中）</td></tr>
+<tr><td class="rowhead">未識別腳本<span class="note">genesis-712 vqb-extension</span></td><td>查無對應 App，<span class="pill verify-single">🔶 待查</span></td></tr>
+<tr><td class="rowhead">hCaptcha</td><td>Shopify 原生功能，<span class="pill internal">非第三方 App</span></td></tr>
+</tbody>
+</table>
+</div>
+
+<h3>(B) 金流與結帳</h3>
+<div class="card">
+  <p class="desc">特商法頁載明信用卡＋PayPay＋超商代碼三種支付；Shop Pay 加速結帳已啟用；無 Amazon Pay／銀行振込／貨到付款；幣別 JPY 含稅；全境免運（沖繩 +1,800円）。</p>
+  <p class="desc">註：首頁 PayPal 字串為 Shopify 樣板腳本、非實際開放（誤判已排除）。</p>
+</div>
+
+<h3>(C) 方案級距 <span class="pill infer">推斷，非實證</span></h3>
+<div class="card">
+  <p class="desc">傾向非 Plus——無原生 B2B／company 功能痕跡；頁面編輯／upsell／評價全靠第三方付費 App 而非 Plus 內建；單幣別單語言；2026 年 checkout.liquid 判斷法已失效故無法 100% 確認。</p>
+</div>
+
+<h3>(D) 商品結構</h3>
+<div class="card">
+  <p class="desc">273 品（sitemap 274 URL）；選項簡單（多為尺寸），顏色拆獨立商品非變體；集合 51 個多維分類（系列／尺寸／用途／檔期）；價格帶 110円～88,800円，主力 8,000～40,000円。</p>
+</div>
+
+<h3>(E) 其他</h3>
+<div class="card">
+  <p class="desc">DNS 標準 Shopify 託管（23.227.38.70／shops.myshopify.com）；僅日文單語（/en 404）；標準響應式無獨立行動站。</p>
+</div>
+</section>
+
+<section>
+<h2>三、B2B 判定（本調查核心問題）</h2>
+<div class="callout danger">
+  <p><b>站上零 B2B</b>——dealer-locate 與 high-volume-shop-list 兩頁都是實體零售店清單（15＋153 家）非批發入口；全站掃 wholesale／卸売／法人／問屋 零命中；「b2b」4 次命中皆為 Google Maps ID 巧合。</p>
+  <p>LABAVO 登記事業含卸売業，但批發關係走線下（電話／Email），不進 Shopify 前台。</p>
+  <p><b>含義：</b>連日本總代理都沒用 Shopify 做 B2B 線上化，B2C 與 B2B 分兩套管道跑。</p>
+</div>
+</section>
+
+<section>
+<h2>四、商業面拆解</h2>
+
+<h3>(A) 定價對照表</h3>
+<div class="tblwrap">
+<table>
+<thead><tr><th>品項</th><th>日本售價（税込）</th><th>美國售價（稅前）</th><th>換算溢價率</th></tr></thead>
+<tbody>
+<tr><td class="rowhead">MP1 EVO</td><td class="num">¥16,800</td><td class="num">$94.99</td><td class="num">+9.2%</td></tr>
+<tr><td class="rowhead">SC45</td><td class="num">¥14,800</td><td class="num">$94.99 起</td><td class="num">−3.8%（日本略低）</td></tr>
+<tr><td class="rowhead">TECH OT-MD BLACK OUT</td><td class="num">¥45,800</td><td class="num">$264.99 起</td><td class="num">+6.7%</td></tr>
+<tr><td class="rowhead">TECH PAC MC EVO</td><td class="num">¥59,800</td><td class="num">$354.99 起</td><td class="num">+4.0%</td></tr>
+</tbody>
+</table>
+</div>
+<p class="lede">匯率概值 1USD≈¥162，2026-07-13。</p>
+<div class="callout clay">
+  <p><span class="pill infer">判讀</span> 溢價遠低於一般代理認知，且含全境免運——代理利潤非靠零售價差。</p>
+</div>
+
+<h3>(B) 內容行銷</h3>
+<div class="card">
+  <p class="desc">blog 僅營運公告／促銷（出荷／展店／福袋／攝影比賽），零教學與使用情境內容；IG 2 萬粉／633 貼文活躍；YT／FB 存在（活躍度查無）；無官方 X。</p>
+  <p class="desc">EDM 誘因主打 LINE 綁定送 ¥1,000 OFF；UGC 靠拍照評論送 ¥1,000 OFF；商品頁有星等評價。</p>
+</div>
+
+<h3>(C) 信任與服務</h3>
+<div class="card">
+  <p class="desc">5 年保固自家客服履約（官網購買免登錄、店購 7 日內登錄）；故障審查 5-10 工作日、換新品免運。</p>
+  <p class="desc">退換極嚴——訂單成立後不接受變更／取消，僅 7 日內初期不良可退換。</p>
+</div>
+
+<h3>(D) 公司背景</h3>
+<div class="card">
+  <p class="desc">ラバボ合同会社（LABAVO LLC），代表鈴木大樹，神奈川県横浜市；2018 設立（歐洲批發起家）、2022/2 與 VETO 簽總代理契約並法人化；員工 3 人；資本金未公開。</p>
+</div>
+</section>
+
+<section>
+<h2>五、給如菓 VETO 案的啟示</h2>
+<p class="lede"><span class="pill infer">以下為分析判斷，非官方揭露</span></p>
+<ol class="insights">
+  <li><b>溢價幾乎打平</b>——代理獲利靠走量＋保固履約＋免運吸收匯差，別把「進口加價」當獲利主力</li>
+  <li><b>B2B 不上 D2C 站</b>——法人批發與 C 端零售分兩套管道，B2B 月結＋B2C 雙軌宜分開動線而非硬塞同一結帳流程</li>
+  <li><b>內容行銷是它的弱項</b>（零教學／情境內容）——台灣站可用工法與使用情境內容差異化</li>
+  <li><b>退換刻意收緊、信任全押原廠 5 年保固</b>——服務成本花在保固履約而非退換彈性，取捨值得參考</li>
+  <li><b>3 人小團隊＋標準方案 Shopify＋App 堆疊即可營運總代理</b>——代理權與保固落地能力比網站規模重要</li>
+</ol>
+</section>
+
+<section>
+<h2>六、查證方法與限制</h2>
+<div class="fine">
+<ul>
+  <li>curl 唯讀抓取（首頁／products.json／collections.json／cart.js／特商法頁／sitemap／DNS）；未登入未下單未提交任何表單</li>
+  <li>方案級距無法外部 100% 確認</li>
+  <li>一支腳本未識別待查</li>
+  <li>金流以特商法頁法定揭露為準、未實測 checkout</li>
+</ul>
+<p>查證日期 2026-07-14。</p>
+</div>
+</section>
+
+<footer>
+  <p>如菓室內裝修・市場調查整理（2026-07-14）</p>
+</footer>
+
+</div>
+
+<script>
+(function(){
+  var root = document.documentElement;
+  var forced = /theme=(dark|light)/.exec(location.hash);
+  var saved = forced ? forced[1] : localStorage.getItem('theme');
+  if (saved === 'dark' || saved === 'light') { root.setAttribute('data-theme', saved); }
+  var btn = document.getElementById('themeToggle');
+  if (btn) {
+    btn.addEventListener('click', function(){
+      var sysDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      var current = root.getAttribute('data-theme') || (sysDark ? 'dark' : 'light');
+      var next = current === 'dark' ? 'light' : 'dark';
+      root.setAttribute('data-theme', next);
+      localStorage.setItem('theme', next);
+    });
+  }
+})();
+</script>
+</body>
+</html>
